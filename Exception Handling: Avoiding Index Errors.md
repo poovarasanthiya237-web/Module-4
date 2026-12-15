@@ -11,8 +11,29 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
-Add code here
+try:
+
+   L = []
+   
+   for i in range(3):
+        
+   item = ['laptop','mobile','pen']
+   
+   L.append(item)
+
+   
+   print(L[4])
+
+except IndexError:
+   
+   print("check index range")
+
 
 ## Output
 
+<img width="1196" height="565" alt="image" src="https://github.com/user-attachments/assets/e23d8cc2-87b6-46cb-9600-d30d6876846f" />
+
 ## Result
+
+Thus the program executed successfully.
+
